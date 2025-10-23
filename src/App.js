@@ -35,12 +35,12 @@ function App() {
   const fallbackPortrait = (e) => {
     e.currentTarget.src = '/placeholder-profile.svg';
   };
-  const roles = ['Software Developer', 'Web Developer', 'Front End Developer'];
   const [wordIndex, setWordIndex] = useState(0);
   const [text, setText] = useState('');
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
+    const roles = ['Software Developer', 'Web Developer', 'Front End Developer'];
     const current = roles[wordIndex % roles.length];
     const delta = isDeleting ? 50 : 90; // typing speed
     const pauseAtEnd = 1000;

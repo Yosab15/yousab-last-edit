@@ -20,7 +20,7 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-particles": "^2.12.2",
-    "react-scripts": "5.0.1",
+    "react-scripts": "^5.0.1",
     "svgo": "^2.8.0",
     "tsparticles": "^3.9.1",
     "tsparticles-slim": "^2.12.0",
